@@ -58,11 +58,13 @@ In Supabase Dashboard → **Database** → **Replication**, enable Realtime for:
   user-facing name helpers display `real_name` when present, otherwise
   `display_name`.
 - Existing users running migration `003` get backfilled groups and `onboarding_completed = true`.
+- Group creation, onboarding, active-group selection, invite links, and member
+  management behavior for migrations `003`, `007`, `013`, and `016` is
+  documented in
+  [`../docs/features/groups-onboarding-invites.md`](../docs/features/groups-onboarding-invites.md).
 - Loan table behavior for migrations `002` and `004` is documented in
   [`../docs/features/loans-and-reminders.md`](../docs/features/loans-and-reminders.md).
 - Feature behavior for migrations `008`, `010`, `015`, and `017` is documented in
   [`../docs/features/library-plays-picker.md`](../docs/features/library-plays-picker.md).
 - Game-night reminder behavior for migration `012` is documented in
-  [`../docs/features/game-night-reminders.md`](../docs/features/game-night-reminders.md).
-- Public invite-code lookup behavior for migration `016` is documented in
   [`../docs/features/game-night-reminders.md`](../docs/features/game-night-reminders.md).
