@@ -15,8 +15,8 @@ A mobile-first PWA for iOS and Android: a shared board game catalogue, ownership
 - **Want to play** — Mark interest on game detail pages
 - **Edit, merge, remove** — Fix catalogue entries, combine duplicates, or remove catalogue records
 - **BGG collection import** — Bulk import from a BGG username
-- **Push notifications** — Game night alerts (Web Push + service worker)
-- **Email notifications** — Fallback via Resend (loans, nights, reminders)
+- **Push notifications** — Game-night, loan, and reminder alerts (Web Push + service worker)
+- **Email notifications** — Group invites, loans, and reminders via Resend
 - **Onboarding** — First-run wizard for new users
 - **Realtime** — Live refresh when games, loans, RSVPs, or plays change
 - **Duplicate detection** — Warns when adding a game that already exists
@@ -38,6 +38,7 @@ A mobile-first PWA for iOS and Android: a shared board game catalogue, ownership
 | [`docs/features/game-night-reminders.md`](docs/features/game-night-reminders.md) | Game-night planning, local-time display, RSVPs, calendar sync and ICS feeds, immediate notifications, daily reminder cron, deployment checks |
 | [`docs/features/library-plays-picker.md`](docs/features/library-plays-picker.md) | Library grouping, persisted filters/view state, copy-between-groups workflow, catalogue edit/merge/remove flows, expansion linking, play logging, stats, offline cache, picker scoring |
 | [`docs/features/loans-and-reminders.md`](docs/features/loans-and-reminders.md) | Loan requests, status transitions, active loan views, due-date reminder cron, deployment checks, troubleshooting |
+| [`docs/features/notifications.md`](docs/features/notifications.md) | Shared Web Push and email delivery, opt-in flows, required secrets, workflow recipients, operational troubleshooting |
 
 ## Quick Start
 

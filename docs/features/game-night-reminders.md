@@ -11,7 +11,9 @@ and candidate games. Notifications are split into:
 - immediate notices when a host creates, updates, or cancels a game night
 - daily reminders for game nights scheduled tomorrow
 
-Both notification paths reuse the app's push and email helpers.
+Both notification paths reuse the app's push and email helpers; see
+[`notifications.md`](notifications.md) for shared delivery setup,
+subscription, and troubleshooting details.
 
 ## Primary codepaths
 

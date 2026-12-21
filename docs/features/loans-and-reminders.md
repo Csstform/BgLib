@@ -13,7 +13,9 @@ moving ownership in the catalogue. The feature tracks two separate concepts:
 
 The loan lifecycle is intentionally lightweight: users request, approve, cancel,
 decline, and mark returned from the app UI. Reminder delivery is a best-effort
-operational task that runs once per active loan due today or tomorrow.
+operational task that runs once per active loan due today or tomorrow. See
+[`notifications.md`](notifications.md) for shared push/email delivery setup and
+troubleshooting.
 
 ## Primary codepaths
 
