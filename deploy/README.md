@@ -251,6 +251,8 @@ curl -fsS -H "Authorization: Bearer $CRON_SECRET" \
 4. In the app: **More → Profile & Settings → Game night notifications → On**
 
 Push requires HTTPS (Cloudflare provides this) and VAPID keys in `.env.local`.
+See [`docs/features/notifications.md`](../docs/features/notifications.md) for
+the full push/email delivery runbook and troubleshooting matrix.
 
 ---
 
